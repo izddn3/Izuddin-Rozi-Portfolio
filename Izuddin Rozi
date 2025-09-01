@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Izuddin - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .header-bg {
+            background-color: #ffffff;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+            border: 1px solid #e2e8f0;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .project-image-container {
+            position: relative;
+            width: 100%;
+            padding-top: 60%; /* Aspect Ratio 5:3 */
+        }
+        .project-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-top-left-radius: 1rem;
+            border-top-right-radius: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 header-bg backdrop-blur-md">
+        <nav class="container flex flex-col sm:flex-row justify-between items-center py-4">
+            <a href="#" class="text-xl font-bold text-gray-900">Muhammad Izuddin</a>
+            <div class="space-x-4 mt-4 sm:mt-0">
+                <a href="#projects" class="text-gray-600 hover:text-blue-600 transition duration-300">Projects</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition duration-300">About</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition duration-300">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="container py-12 md:py-24 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                Hello, I'm <span class="text-blue-600">Muhammad Izuddin</span>.
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+                A Technology Management graduate with a passion for marketing, events, and communications.
+                I bring creative ideas and a detail-oriented approach to every project.
+            </p>
+            <div class="mt-8 flex justify-center space-x-4">
+                <a href="#projects" class="px-6 py-3 bg-blue-600 text-white font-semibold rounded-full shadow-md hover:bg-blue-700 transition duration-300">
+                    View My Work
+                </a>
+                <a href="#contact" class="px-6 py-3 bg-white text-gray-800 font-semibold rounded-full shadow-md hover:bg-gray-100 transition duration-300 border border-gray-200">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container py-12 md:py-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">My Work</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Beep.my Project Card -->
+            <div class="card overflow-hidden">
+                <div class="project-image-container">
+                    <img src="https://placehold.co/600x360/e2e8f0/64748b?text=Beep.my" alt="Beep.my Social Media Content" class="project-image">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-900">Beep.my Digital Marketing & Content Strategy</h3>
+                    <p class="mt-2 text-gray-600">
+                        As a Marketing & Communications Intern at StoreHub, I supported the digital marketing team in developing and executing content campaigns for Beep.my. My responsibilities included drafting and scheduling content for social media platforms like Instagram and LinkedIn, designing visuals with Canva and Figma, and conducting market research to inform content strategy and improve brand engagement.
+                    </p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Social Media</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Content Strategy</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Graphic Design</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Market Research</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600">Canva</span>
+                    </div>
+                    <!-- Link to the new showcase page -->
+                    <a href="beep-my-showcase.html" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">View Project →</a>
+                </div>
+            </div>
+
+            <!--
+                IMPORTANT: This is a placeholder project.
+                To add your own, replace the image URL, title, description, and link.
+            -->
+            <div class="card overflow-hidden">
+                <div class="project-image-container">
+                    <img src="https://placehold.co/600x360/e2e8f0/64748b?text=STEM+Events" alt="STEM Event Planning" class="project-image">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-900">STEM Event Coordination</h3>
+                    <p class="mt-2 text-gray-600">
+                        I assisted in organizing and executing STEM-related events and workshops at UTeM, ensuring
+                        smooth on-site operations and technical support.
+                    </p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Event Planning</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Technical Support</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600">Logistics</span>
+                    </div>
+                    <!-- Replace with a link to a detailed case study or photos from the event -->
+                    <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">View Project →</a>
+                </div>
+            </div>
+
+            <!--
+                IMPORTANT: This is a placeholder project.
+                To add your own, replace the image URL, title, description, and link.
+            -->
+            <div class="card overflow-hidden">
+                <div class="project-image-container">
+                    <img src="https://placehold.co/600x360/e2e8f0/64748b?text=Technical+Demos" alt="Technical Demonstrations" class="project-image">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-900">Technical Demonstrations</h3>
+                    <p class="mt-2 text-gray-600">
+                        I conducted hands-on technical demonstrations using tools like Micro:bits and 3D pens,
+                        translating complex concepts into engaging, practical activities.
+                    </p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Public Speaking</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600 mr-2">Problem Solving</span>
+                        <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-medium text-gray-600">Training</span>
+                    </div>
+                    <!-- Replace with a link to a detailed case study or video of the demo -->
+                    <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container py-12 md:py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900">About Me</h2>
+        </div>
+        <div class="max-w-3xl mx-auto text-center">
+            <p class="text-lg text-gray-600">
+                I am a results-oriented Technology Management graduate with a strong foundation in marketing, events, and communications. My experience is a unique blend of technical expertise and creative execution, honed through internships at StoreHub and UTeM's Pusat Pengurusan Kolaborasi RICE. I'm skilled in social media content creation, digital marketing strategy, and graphic design using tools like Canva and Figma. Beyond the technical, I have a proven track record in event coordination, public speaking, and leadership, demonstrated through my roles as a Class Representative and Council Member. I thrive in dynamic environments and am eager to leverage my adaptability, strong communication skills, and passion for technology to contribute to an innovative team.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container py-12 md:py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Get In Touch</h2>
+        </div>
+        <div class="max-w-lg mx-auto p-8 card text-center">
+            <p class="text-lg text-gray-600">
+                I'm currently seeking new opportunities in marketing, events, and communications. Feel free to reach out to discuss how I can contribute to your team!
+            </p>
+            <div class="mt-6 flex flex-col items-center space-y-4">
+                <a href="mailto:izddn3gmail.com" class="text-blue-600 hover:text-blue-800 transition duration-300 font-medium text-lg flex items-center">
+                    <span class="mr-2">✉️</span>izddn3gmail.com
+                </a>
+                <a href="tel:+60178934991" class="text-blue-600 hover:text-blue-800 transition duration-300 font-medium text-lg flex items-center">
+                    <span class="mr-2">📞</span>+60-17-893-4991
+                </a>
+                <!-- You can add your LinkedIn profile link here -->
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" class="text-blue-600 hover:text-blue-800 transition duration-300 font-medium text-lg flex items-center">
+                    <svg class="mr-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    LinkedIn Profile
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-center text-gray-400 py-6 mt-12">
+        <div class="container">
+            <p>&copy; 2025 Muhammad Izuddin. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
